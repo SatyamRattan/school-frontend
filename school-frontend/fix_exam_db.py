@@ -1,0 +1,1 @@
+/var/www/frontend/fix_exam_db.py

@@ -1,0 +1,1 @@
+/var/www/frontend/next.config.ts
